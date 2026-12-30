@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+/05_实验日志/day8_A3/csr_agent_a3_raw.jsonl

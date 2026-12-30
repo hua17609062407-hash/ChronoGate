@@ -1,0 +1,2 @@
+# Preserve the exact bytes of frozen artifacts on every checkout.
+* -text

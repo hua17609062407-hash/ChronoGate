@@ -1,0 +1,142 @@
+{
+  "anonymity_scan": {
+    "files_scanned": [
+      "a0_live.py",
+      "a0_replay.py",
+      "a0_runner.py",
+      "csr_agent_a0_etcd_live.csv",
+      "csr_agent_a0_pilot_check.csv",
+      "csr_agent_a0_raw.jsonl",
+      "csr_agent_a0_regimes_matrix.csv",
+      "csr_agent_a0_report.md",
+      "determinacy.py",
+      "etcd_client.py",
+      "version_proof.py"
+    ],
+    "findings": {},
+    "match_count": 0
+  },
+  "cloud_api_calls": 0,
+  "elapsed_seconds": 40.420692987000166,
+  "etcd": {
+    "etcdcluster": "not_decided",
+    "etcdserver": "3.5.5"
+  },
+  "failure": null,
+  "gates": {
+    "G0": true,
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": true
+  },
+  "inputs_after": {
+    "frozen_directories": {
+      "ase2027_ieee": {
+        "entries": 11,
+        "sha256": "2a35b0133386da7ba686858b8aef5d4d32e2fff7ecd4675eef63e8b3dcfaf509"
+      },
+      "csr_spec_v2": {
+        "entries": 114,
+        "sha256": "28bc99985a0adce7071661eba7d10d8b5c44c68fbe69820f69ea2c8e70a225e0"
+      },
+      "csr_spec_v3": {
+        "entries": 17,
+        "sha256": "bb7f88e305005ff5ed47b75f4e5cca474ad09ebf4deacc79c6bdf1a19cc32be3"
+      },
+      "csr_spec_v3_1": {
+        "entries": 10,
+        "sha256": "a966b8066f32fbfdbe19602796ced68a0d81d3dca671cb0c5e1a146eedfd11aa"
+      },
+      "阶段日志": {
+        "entries": 65,
+        "sha256": "bd4e3690211e0bc9b66d7304e25dee4c6b7ff54cedfdefaad7ee31fb15a3b699"
+      }
+    },
+    "pilot_zip_sha256": "aab99afc101155de279b99a137da5fc8f64e66ce59c7a472b8b72bc5f3e3c76b",
+    "spec_sha256": "de4bf067e3030cf918e8e9ec90bd3d3ce0952001ec075e017336db8d6b372b6c",
+    "v3_raw_uncompressed_sha256": "184e1ab6d8eb9c08a3ac47740c33ebb805fb96dfc2da8b0f95750d05a767a7f2"
+  },
+  "inputs_before": {
+    "frozen_directories": {
+      "ase2027_ieee": {
+        "entries": 11,
+        "sha256": "2a35b0133386da7ba686858b8aef5d4d32e2fff7ecd4675eef63e8b3dcfaf509"
+      },
+      "csr_spec_v2": {
+        "entries": 114,
+        "sha256": "28bc99985a0adce7071661eba7d10d8b5c44c68fbe69820f69ea2c8e70a225e0"
+      },
+      "csr_spec_v3": {
+        "entries": 17,
+        "sha256": "bb7f88e305005ff5ed47b75f4e5cca474ad09ebf4deacc79c6bdf1a19cc32be3"
+      },
+      "csr_spec_v3_1": {
+        "entries": 10,
+        "sha256": "a966b8066f32fbfdbe19602796ced68a0d81d3dca671cb0c5e1a146eedfd11aa"
+      },
+      "阶段日志": {
+        "entries": 65,
+        "sha256": "bd4e3690211e0bc9b66d7304e25dee4c6b7ff54cedfdefaad7ee31fb15a3b699"
+      }
+    },
+    "pilot_zip_sha256": "aab99afc101155de279b99a137da5fc8f64e66ce59c7a472b8b72bc5f3e3c76b",
+    "spec_sha256": "de4bf067e3030cf918e8e9ec90bd3d3ce0952001ec075e017336db8d6b372b6c",
+    "v3_raw_uncompressed_sha256": "184e1ab6d8eb9c08a3ac47740c33ebb805fb96dfc2da8b0f95750d05a767a7f2"
+  },
+  "llm_api_calls": 0,
+  "protocol": "CSR-Agent-Day1-A0-v1",
+  "python": "3.12.3",
+  "random_seed": 20261229,
+  "raw_audit": {
+    "compacted_errors": 246,
+    "events": {
+      "determinacy_control": 49,
+      "determinacy_replay": 612,
+      "etcd_request": 4112,
+      "etcd_response": 4112,
+      "execution_end": 1,
+      "gate": 3,
+      "live_result": 84,
+      "live_run": 1,
+      "matrix_replay": 8160,
+      "mobile_determinacy": 1,
+      "pilot_cell": 354,
+      "pilot_execution": 1,
+      "pilot_replay": 612,
+      "pilot_table": 3,
+      "postflight_inputs": 1,
+      "preflight": 1,
+      "read_blocked": 6,
+      "smoke_oracle": 368,
+      "smoke_query": 960,
+      "smoke_schedule": 20,
+      "smoke_submission": 480
+    },
+    "records": 19941,
+    "wire_endpoints": {
+      "/v3/kv/compaction": 36,
+      "/v3/kv/deleterange": 2,
+      "/v3/kv/put": 285,
+      "/v3/kv/range": 1836,
+      "/v3/kv/txn": 1952,
+      "/version": 1
+    },
+    "wire_exchanges": 4112
+  },
+  "run_uuid": "c55345ab-2268-4f08-aa15-18f0b0b17998",
+  "self_hash": "external detached digest",
+  "sha256": {
+    "code/a0_live.py": "48a4abf1a03d0451ed8d1ea3a4016f90314fef3d6c3dd7caf7e853b96d32530e",
+    "code/a0_replay.py": "462664eb1bdce1ab4c469498062f01bece24b072b4b942657f57e1c25d181579",
+    "code/a0_runner.py": "a8966065e744df388f6b1b090b031801e50022b6113be6abf6978e0d868cc3ec",
+    "code/determinacy.py": "81bbf135083d021c42fdb2afd36a0e48a2aecdb59aa5f5a100cbef2ed4acac18",
+    "code/etcd_client.py": "055b680d3c65649094db69866c097de018e6078af67abc95b652640258453430",
+    "code/version_proof.py": "7f54bf402e121bf6ed009b7b0ed71573fa9fc2a3778e848c94e4585d4d4064c7",
+    "logs/csr_agent_a0_raw.jsonl": "0e1631d7f16f7148d9ffbbd24b149bd819ee759415daa7f96a1fe1ed6dc48669",
+    "results/csr_agent_a0_etcd_live.csv": "e3ff3fc02faf6a8964c1d34378c2f64f7d2a0cfb1b4f495a96f345401b4730c7",
+    "results/csr_agent_a0_pilot_check.csv": "502ee35e51df6020c293cacc4f3e7ab71800beee072a225bd7adad5c8d038eb7",
+    "results/csr_agent_a0_regimes_matrix.csv": "fb83865c2074b4a9c3db7c0d6c1c316ac091c37dbe2f2a0741d696e124f7ce59",
+    "results/csr_agent_a0_report.md": "b70cd39e2b931c193d01da0e81e5de60470618301c01b6c70b87d950a4bc4c42"
+  }
+}
